@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Thaís Vitória Dantas Araújo — Currículo ATS</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    background: #ffffff;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cv {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 48px;
+  }
+
+  h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3a6ea5;
+    margin: 0 0 4px 0;
+  }
+
+  .cargo {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+  }
+
+  .contato {
+    font-size: 14px;
+    margin: 0 0 20px 0;
+  }
+
+  .contato p {
+    margin: 0 0 2px 0;
+  }
+
+  h2 {
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #3a6ea5;
+    border-bottom: 2px solid #3a6ea5;
+    padding-bottom: 3px;
+    margin: 22px 0 10px 0;
+  }
+
+  h3 {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 14px 0 2px 0;
+  }
+
+  p {
+    margin: 0 0 8px 0;
+  }
+
+  .meta {
+    font-weight: bold;
+    margin: 0 0 4px 0;
+  }
+
+  ul {
+    margin: 0 0 10px 0;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 4px;
+  }
+
+  .job, .project, .edu-entry {
+    margin-bottom: 14px;
+  }
+
+  .job:last-child, .project:last-child, .edu-entry:last-child {
+    margin-bottom: 0;
+  }
+
+  .tech-line {
+    margin: 0 0 8px 0;
+  }
+
+  .tech-line strong {
+    font-weight: bold;
+  }
+
+  #btn-pdf {
+    position: fixed; bottom: 24px; right: 24px;
+    background: #374151; color: #fff; border: none;
+    padding: 10px 18px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 600;
+    border-radius: 5px; cursor: pointer;
+    box-shadow: 0 4px 18px rgba(0,0,0,.3);
+    display: flex; align-items: center; gap: 7px;
+    z-index: 999; transition: background .15s;
+  }
+  #btn-pdf:hover { background: #374151; }
+
+  @media print {
+    @page {
+      size: A4;
+      margin: 10mm 15mm;
+    }
+    #btn-pdf { display: none !important; }
+
+    body { font-size: 11.3px; line-height: 1.4; }
+    .cv { max-width: 100%; padding: 0; margin: 0; }
+
+    h1 { font-size: 20.5px; margin-bottom: 3px; }
+    .cargo { font-size: 13.5px; margin-bottom: 7px; }
+    .contato { font-size: 11.3px; margin-bottom: 13px; }
+    .contato p { margin-bottom: 1px; }
+
+    h2 { font-size: 13px; margin: 13px 0 6px 0; padding-bottom: 2px; border-bottom-width: 2px; }
+    h3 { font-size: 12px; margin: 8px 0 2px 0; }
+
+    p { margin-bottom: 5px; }
+    .meta { margin-bottom: 2px; }
+    ul { margin-bottom: 6px; padding-left: 18px; }
+    li { margin-bottom: 2px; }
+
+    .job, .project, .edu-entry { margin-bottom: 7px; }
+    .tech-line { margin-bottom: 5px; }
+
+    h2 { break-after: avoid; }
+    h3 { break-after: avoid; }
+    .job, .project, .edu-entry { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<button id="btn-pdf" onclick="window.print()">
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+    <polyline points="7 10 12 15 17 10"/>
+    <line x1="12" y1="15" x2="12" y2="3"/>
+  </svg>
+  Baixar PDF
+</button>
+
+<div class="cv">
+
+  <h1>Thaís Vitória Dantas Araújo</h1>
+  <div class="cargo">Assistente de Recursos Humanos</div>
+
+  <div class="contato">
+    <p>E-mail: vthais964@gmail.com</p>
+    <p>Telefone: (85) 99147-9971</p>
+    <p>LinkedIn: linkedin.com/in/thaisvitoriad</p>
+    <p>Localização: Caucaia — CE</p>
+  </div>
+
+  <h2>Resumo Profissional</h2>
+  <p>Profissional de Administração com sólida vivência no desenvolvimento de pessoas e suporte administrativo. Experiência prática em rotinas de capacitação, facilitação de treinamentos e acompanhamento de indicadores de frequência e comunicação interna. Facilidade para lidar com diferentes perfis, habilidades de liderança desenvolvidas em projetos voluntários e domínio do pacote Microsoft 365. Busco aplicar minha capacidade de organização, didática e foco em pessoas para otimizar rotinas de Recursos Humanos.</p>
+
+  <h2>Experiência Profissional</h2>
+
+  <div class="job">
+    <h3>Instrutora de Informática</h3>
+    <p class="meta">Seven Educação — Caucaia, CE | 2024 — Atual</p>
+    <ul>
+      <li>Elaboração, planejamento e facilitação de treinamentos teóricos e práticos para turmas em formação, atuando diretamente no desenvolvimento de competências dos alunos.</li>
+      <li>Gestão de rotinas administrativas acadêmicas, incluindo controle de frequência, acompanhamento de desempenho e projeção de prazos para conclusão de módulos.</li>
+      <li>Organização e condução de workshops temáticos voltados à capacitação e ao engajamento das turmas.</li>
+      <li>Criação de peças gráficas e materiais visuais para comunicação institucional, aplicando noções de marketing digital para engajamento do público.</li>
+      <li>Atendimento e suporte contínuo para esclarecimento de dúvidas, adaptando a comunicação para lidar de forma assertiva com diferentes perfis.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <h3>Monitora de Informática e Administração — Estágio</h3>
+    <p class="meta">Seven Educação — Caucaia, CE | 2022 — 2024</p>
+    <ul>
+      <li>Suporte operacional direto aos instrutores durante a condução de dinâmicas e aulas, auxiliando no processo de aprendizado e integração de novos alunos.</li>
+      <li>Atendimento imediato para resolução de dúvidas operacionais e suporte na execução de exercícios práticos em sala.</li>
+      <li>Organização do ambiente de aula, preparação prévia de materiais didáticos e controle de equipamentos.</li>
+    </ul>
+  </div>
+
+  <h2>Voluntariado e Liderança</h2>
+
+  <div class="project">
+    <h3>Coordenadora de Jovens</h3>
+    <p class="meta">Paróquia São José Operário Araturi | 2024 — 2026</p>
+    <ul>
+      <li>Liderança de equipes e gestão de grupos, promovendo o engajamento e a integração dos participantes.</li>
+      <li>Planejamento, organização e execução de eventos e reuniões, com foco em clima e acolhimento.</li>
+      <li>Mediação de conflitos e desenvolvimento de escuta ativa e comunicação interpessoal.</li>
+    </ul>
+  </div>
+
+  <h2>Competências e Cursos</h2>
+  <p class="tech-line"><strong>Hard Skills:</strong> Rotinas Administrativas, Treinamento e Desenvolvimento, Pacote Microsoft 365, Comunicação Interna e Institucional, Criação de Conteúdo/Design Básico, Marketing Digital.</p>
+  <p class="tech-line"><strong>Soft Skills:</strong> Comunicação Assertiva, Inteligência Emocional, Resolução de Problemas, Trabalho em Equipe, Proatividade.</p>
+  <p class="tech-line"><strong>Idiomas:</strong> Espanhol Básico.</p>
+  <p class="tech-line"><strong>Cursos Adicionais:</strong> Marketing Digital — 16h — Seven Educação / Auxiliar de Escritório — 40h — Prefeitura de Caucaia.</p>
+
+  <h2>Formação Acadêmica</h2>
+
+  <div class="edu-entry">
+    <h3>Bacharelado em Administração</h3>
+    <p>Centro Universitário Fatene | 4º semestre — Cursando</p>
+  </div>
+
+  <div class="edu-entry">
+    <h3>Técnico em Administração</h3>
+    <p>Seven Educação | 2025 — Concluído</p>
+  </div>
+
+</div>
+
+<script>
+  var originalTitle = document.title;
+
+  window.addEventListener('beforeprint', function () {
+    document.title = '';
+  });
+
+  window.addEventListener('afterprint', function () {
+    document.title = originalTitle;
+  });
+
+  document.getElementById('btn-pdf').addEventListener('click', function () {
+    window.print();
+  });
+</script>
+</body>
+</html>
